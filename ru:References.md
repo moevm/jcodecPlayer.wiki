@@ -13,4 +13,5 @@
 
 Другое:
 - https://ru.wikipedia.org/wiki/RTSP
-
+- https://ffmpeg.org/doxygen/2.0/doc_2examples_2muxing_8c-example.html (пример muxing упаковывание видеопотока в контейнер с использованием ffmpeg)
+- https://github.com/Matroska-Org/jebml (библиотека для работы с  форматом Matroska)
